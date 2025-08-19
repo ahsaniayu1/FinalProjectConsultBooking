@@ -1,0 +1,830 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\dealerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\dealerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\extensions\\dataaccesslayerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\extensions\\dataaccesslayerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\controllers\\dealercarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\dealercarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\controllers\\dealerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\dealerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\carbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\carbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\consult.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\consult.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\consult.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\consult.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\consult.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\consult.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\api\\consult.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\consult.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\consulthistorybl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\consulthistorybl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\icarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\icarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\icar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\icar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\extensions\\businesslayerserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\extensions\\businesslayerserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\consulthistoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\consulthistoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\iconsulthistorybl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\iconsulthistorybl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\consulthistoryinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\consulthistoryinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\isalespersonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\isalespersonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\salespersonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\salespersonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\guestbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\guestbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\guestinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\guestinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\iguestbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\iguestbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\idealercarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\idealercarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\cardal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\cardal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\guestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\guestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\iguest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\iguest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dealercarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dealercarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dealerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dealerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\idealer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\idealer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\idealerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\idealerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\isalesperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\isalesperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\idealercar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\idealercar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\iconsulthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\iconsulthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\guestdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\guestdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\dealercardal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\dealercardal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\consulthistorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\consulthistorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\cardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\cardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\salespersondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\salespersondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\consulthistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\consulthistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\dealercardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\dealercardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bl\\dto\\dealerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\dto\\dealerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.dal\\salespersondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\salespersondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE60008-B1AC-4B68-8B51-54186553BCFC}|Consult.BO\\Consult.BO.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bo\\models\\automotiveconsultcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE60008-B1AC-4B68-8B51-54186553BCFC}|Consult.BO\\Consult.BO.csproj|solutionrelative:consult.bo\\models\\automotiveconsultcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE60008-B1AC-4B68-8B51-54186553BCFC}|Consult.BO\\Consult.BO.csproj|d:\\users\\administrator\\source\\repos\\solution_consultbooking\\consult.bo\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE60008-B1AC-4B68-8B51-54186553BCFC}|Consult.BO\\Consult.BO.csproj|solutionrelative:consult.bo\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataAccessLayerExtensions.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
+              "RelativeToolTip": "Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:24:56.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DealerDAL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\DealerDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\DealerDAL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\DealerDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\DealerDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:28:50.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T14:53:13.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:50:47.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DealerCarsController.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Controllers\\DealerCarsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\DealerCarsController.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Controllers\\DealerCarsController.cs",
+              "RelativeToolTip": "API\\Controllers\\DealerCarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:47:20.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DealersController.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Controllers\\DealersController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\DealersController.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Controllers\\DealersController.cs",
+              "RelativeToolTip": "API\\Controllers\\DealersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:44:03.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Consult.DAL",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\Consult.DAL.csproj",
+              "RelativeDocumentMoniker": "Consult.DAL\\Consult.DAL.csproj",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\Consult.DAL.csproj",
+              "RelativeToolTip": "Consult.DAL\\Consult.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T09:07:29.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\CarBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\CarBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\CarBL.cs",
+              "RelativeToolTip": "Consult.BL\\CarBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T08:45:20.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\CarsController.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:10:42.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Consult.BL",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\Consult.BL.csproj",
+              "RelativeDocumentMoniker": "Consult.BL\\Consult.BL.csproj",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\Consult.BL.csproj",
+              "RelativeToolTip": "Consult.BL\\Consult.BL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T10:51:21.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Consult.API",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Consult.API.csproj",
+              "RelativeDocumentMoniker": "API\\Consult.API.csproj",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Consult.API.csproj",
+              "RelativeToolTip": "API\\Consult.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T14:08:23.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Consult.API",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Consult.API.csproj",
+              "RelativeDocumentMoniker": "API\\Consult.API.csproj",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\API\\Consult.API.csproj",
+              "RelativeToolTip": "API\\Consult.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T14:34:44.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConsultHistoryBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\ConsultHistoryBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\ConsultHistoryBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\ConsultHistoryBL.cs",
+              "RelativeToolTip": "Consult.BL\\ConsultHistoryBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:08:21.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICarBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\ICarBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\ICarBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\ICarBL.cs",
+              "RelativeToolTip": "Consult.BL\\ICarBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:03:29.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICar.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ICar.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\ICar.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ICar.cs",
+              "RelativeToolTip": "Consult.DAL\\ICar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:09:12.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BusinessLayerServiceExtensions.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "RelativeToolTip": "Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:57:29.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ConsultHistoryUpdateDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:32:04.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IConsultHistoryBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IConsultHistoryBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\IConsultHistoryBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IConsultHistoryBL.cs",
+              "RelativeToolTip": "Consult.BL\\IConsultHistoryBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:06:39.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConsultHistoryInsertDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:12:54.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SalesPersonBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\SalesPersonBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\SalesPersonBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\SalesPersonBL.cs",
+              "RelativeToolTip": "Consult.BL\\SalesPersonBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:59:32.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ISalesPersonBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\ISalesPersonBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\ISalesPersonBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\ISalesPersonBL.cs",
+              "RelativeToolTip": "Consult.BL\\ISalesPersonBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:56:34.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GuestBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\GuestBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\GuestBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\GuestBL.cs",
+              "RelativeToolTip": "Consult.BL\\GuestBL.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:34:53.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GuestInsertDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:56:59.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IGuestBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IGuestBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\IGuestBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IGuestBL.cs",
+              "RelativeToolTip": "Consult.BL\\IGuestBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:29:17.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDealerCarBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IDealerCarBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\IDealerCarBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IDealerCarBL.cs",
+              "RelativeToolTip": "Consult.BL\\IDealerCarBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:24:35.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CarDAL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\CarDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\CarDAL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\CarDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\CarDAL.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:11:14.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ICrud.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ICrud.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\ICrud.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ICrud.cs",
+              "RelativeToolTip": "Consult.DAL\\ICrud.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T08:44:49.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GuestDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\GuestDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\GuestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:06:34.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IGuest.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IGuest.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\IGuest.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IGuest.cs",
+              "RelativeToolTip": "Consult.DAL\\IGuest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:36:46.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DealerCarBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DealerCarBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DealerCarBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DealerCarBL.cs",
+              "RelativeToolTip": "Consult.BL\\DealerCarBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:25:29.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DealerBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DealerBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DealerBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DealerBL.cs",
+              "RelativeToolTip": "Consult.BL\\DealerBL.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:12:48.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IDealer.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IDealer.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\IDealer.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IDealer.cs",
+              "RelativeToolTip": "Consult.DAL\\IDealer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:27:20.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IDealerBL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IDealerBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\IDealerBL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\IDealerBL.cs",
+              "RelativeToolTip": "Consult.BL\\IDealerBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:11:14.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ISalesPerson.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ISalesPerson.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\ISalesPerson.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ISalesPerson.cs",
+              "RelativeToolTip": "Consult.DAL\\ISalesPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:40:52.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IDealerCar.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IDealerCar.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\IDealerCar.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IDealerCar.cs",
+              "RelativeToolTip": "Consult.DAL\\IDealerCar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:31:24.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IConsultHistory.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IConsultHistory.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\IConsultHistory.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\IConsultHistory.cs",
+              "RelativeToolTip": "Consult.DAL\\IConsultHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:59:49.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GuestDAL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\GuestDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\GuestDAL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\GuestDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\GuestDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:37:55.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DealerCarDAL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\DealerCarDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\DealerCarDAL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\DealerCarDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\DealerCarDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:32:12.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ConsultHistoryDAL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ConsultHistoryDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\ConsultHistoryDAL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\ConsultHistoryDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\ConsultHistoryDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:06:41.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CarDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\CarDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\CarDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\CarDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\CarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:54:59.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SalesPersonDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:08:51.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ConsultHistoryDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:10:56.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DealerCarDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerCarDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\DealerCarDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerCarDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\DealerCarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:59:04.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DealerDTO.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\DealerDTO.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\DealerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:55:50.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SalesPersonDAL.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\SalesPersonDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\SalesPersonDAL.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.DAL\\SalesPersonDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\SalesPersonDAL.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:42:18.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AutomotiveConsultContext.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "RelativeDocumentMoniker": "Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "RelativeToolTip": "Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwCUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:05:53.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BO\\Class1.cs",
+              "RelativeDocumentMoniker": "Consult.BO\\Class1.cs",
+              "ToolTip": "D:\\Users\\Administrator\\source\\repos\\Solution_ConsultBooking\\Consult.BO\\Class1.cs",
+              "RelativeToolTip": "Consult.BO\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T08:44:18.594Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

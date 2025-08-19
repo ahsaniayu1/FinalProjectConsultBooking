@@ -1,0 +1,17 @@
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\bin\Debug\net9.0\Consult.DAL.deps.json
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\bin\Debug\net9.0\Consult.DAL.runtimeconfig.json
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\bin\Debug\net9.0\Consult.DAL.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\bin\Debug\net9.0\Consult.DAL.pdb
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\bin\Debug\net9.0\Consult.BO.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\bin\Debug\net9.0\Consult.BO.pdb
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.csproj.AssemblyReference.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.AssemblyInfoInputs.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.AssemblyInfo.cs
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.csproj.CoreCompileInputs.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult..D93FF7D2.Up2Date
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\refint\Consult.DAL.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.pdb
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\Consult.DAL.genruntimeconfig.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.DAL\obj\Debug\net9.0\ref\Consult.DAL.dll

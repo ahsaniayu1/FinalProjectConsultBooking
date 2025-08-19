@@ -1,0 +1,12 @@
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\bin\Debug\net9.0\Consult.BO.deps.json
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\bin\Debug\net9.0\Consult.BO.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\bin\Debug\net9.0\Consult.BO.pdb
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.csproj.AssemblyReference.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.AssemblyInfoInputs.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.AssemblyInfo.cs
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.csproj.CoreCompileInputs.cache
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\refint\Consult.BO.dll
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\Consult.BO.pdb
+D:\Users\Administrator\source\repos\Solution_ConsultBooking\Consult.BO\obj\Debug\net9.0\ref\Consult.BO.dll

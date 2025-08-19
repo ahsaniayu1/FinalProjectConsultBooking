@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "AutoMapper >= 15.0.1",
+      "Microsoft.Extensions.DependencyInjection >= 9.0.7",
+      "Microsoft.Extensions.DependencyInjection.Abstractions >= 9.0.7"
+    ]
+  },
+  "packageFolders": {
+    "D:\\Users\\bsi80257\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Consult.BL.csproj",
+      "projectName": "Consult.BL",
+      "projectPath": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Consult.BL.csproj",
+      "packagesPath": "D:\\Users\\bsi80257\\.nuget\\packages\\",
+      "outputPath": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "D:\\Users\\bsi80257\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BO\\Consult.BO.csproj": {
+              "projectPath": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BO\\Consult.BO.csproj"
+            },
+            "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\Consult.DAL.csproj": {
+              "projectPath": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\Consult.DAL.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "dependencies": {
+          "AutoMapper": {
+            "target": "Package",
+            "version": "[15.0.1, )"
+          },
+          "Microsoft.Extensions.DependencyInjection": {
+            "target": "Package",
+            "version": "[9.0.7, )"
+          },
+          "Microsoft.Extensions.DependencyInjection.Abstractions": {
+            "target": "Package",
+            "version": "[9.0.7, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.\r\n  An error occurred while sending the request.\r\n  The remote name could not be resolved: 'api.nuget.org'",
+      "libraryId": "Microsoft.EntityFrameworkCore.SqlServer"
+    }
+  ]
+}
