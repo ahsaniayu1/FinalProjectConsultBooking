@@ -1,0 +1,80 @@
+﻿@model Consult.ASPCoreClient.Models.ConsultHistoryInsert
+
+@{
+    ViewData["Title"] = "Create New Consultation";
+}
+
+<h3>Create New Consultation</h3>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="GuestId" class="control-label">Guest</label>
+        <select asp-for="GuestId" class="form-control">
+            <option value="">Select Guest</option>
+            @foreach (var guest in ViewBag.Guests as IEnumerable<SelectListItem>)
+            {
+                <option value="@guest.Value">@guest.Text</option>
+            }
+        </select>
+        <span asp-validation-for="GuestId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="SalesPersonId" class="control-label">Salesperson</label>
+        <select asp-for="SalesPersonId" class="form-control">
+            <option value="">Select Salesperson</option>
+            @foreach (var salesperson in ViewBag.SalesPersons as IEnumerable<SelectListItem>)
+            {
+                <option value="@salesperson.Value">@salesperson.Text</option>
+            }
+        </select>
+        <span asp-validation-for="SalesPersonId" class="text-danger"></span>
+    </div>
+
+    @* <div class="form-group">
+        <label asp-for="CarId" class="control-label">Car</label>
+        <select asp-for="CarId" class="form-control">
+            <option value="">Select Car</option>
+            @foreach (var car in ViewBag.Cars as IEnumerable<SelectListItem>)
+            {
+                <option value="@car.Value">@car.Text</option>
+            }
+        </select>
+        <span asp-validation-for="CarId" class="text-danger"></span>
+    </div> *@
+
+    <div class="form-group">
+        <label asp-for="DealerCarId" class="control-label">Dealer Car</label>
+        <select asp-for="DealerCarId" class="form-control">
+            <option value="">Select Dealer Car</option>
+            @foreach (var dealerCar in ViewBag.DealerCars as IEnumerable<SelectListItem>)
+            {
+                <option value="@dealerCar.Value">@dealerCar.Text</option>
+            }
+        </select>
+        <span asp-validation-for="DealerCarId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ConsultDate" class="control-label">Consultation Date</label>
+        <input asp-for="ConsultDate" class="form-control" type="datetime-local" />
+        <span asp-validation-for="ConsultDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Status" class="control-label">Status</label>
+        <select asp-for="Status" class="form-control">
+            <option value="Booked">Booked</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+            <option value="NoShow">NoShow</option>
+        </select>
+        <span asp-validation-for="Status" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <button type="submit" class="btn btn-primary">Create Consultation</button>
+    </div>
+</form>
+
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

@@ -21,7 +21,11 @@ public partial class ConsultHistory
 
     public string Status { get; set; }
 
+    public int? DealerCarId { get; set; }
+
     public virtual Car Car { get; set; }
+
+    public virtual DealerCar DealerCar { get; set; }
 
     public virtual Guest Guest { get; set; }
 

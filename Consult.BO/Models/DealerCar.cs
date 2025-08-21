@@ -21,6 +21,8 @@ public partial class DealerCar
 
     public virtual Car Car { get; set; }
 
+    public virtual ICollection<ConsultHistory> ConsultHistories { get; set; } = new List<ConsultHistory>();
+
     public virtual Dealer Dealer { get; set; }
 
     public virtual ICollection<Loicar> Loicars { get; set; } = new List<Loicar>();

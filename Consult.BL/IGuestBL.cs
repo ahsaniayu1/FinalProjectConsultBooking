@@ -8,6 +8,7 @@ namespace Consult.BL
     {
         IEnumerable<GuestDTO> GetGuests();
         GuestDTO GetById(int id);
+        GuestDTO AddGuest(GuestInsertDTO guestInsertDto);
         IEnumerable<GuestDTO> GetByName(string name);
     }
 }

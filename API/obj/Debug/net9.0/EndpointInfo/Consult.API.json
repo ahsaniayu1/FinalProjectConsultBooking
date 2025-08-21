@@ -130,6 +130,199 @@
         }
       }
     },
+    "/api/ConsultHistories": {
+      "get": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConsultHistoryDTO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConsultHistoryDTO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConsultHistoryDTO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultHistoryInsertDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultHistoryInsertDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultHistoryInsertDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ConsultHistories/{id}": {
+      "get": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultHistoryDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultHistoryDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultHistoryDTO"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ConsultHistories/consultHistory/{guestId}": {
+      "get": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "parameters": [
+          {
+            "name": "guestId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ConsultHistories/{id}/status-notes": {
+      "put": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultHistoryUpdateStatusNotesDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultHistoryUpdateStatusNotesDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsultHistoryUpdateStatusNotesDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/DealerCars": {
       "get": {
         "tags": [
@@ -204,6 +397,29 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "/api/DealerCars/dealer/{dealerId}": {
+      "get": {
+        "tags": [
+          "DealerCars"
+        ],
+        "parameters": [
+          {
+            "name": "dealerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
           }
         }
       }
@@ -286,6 +502,90 @@
         }
       }
     },
+    "/api/Guests": {
+      "get": {
+        "tags": [
+          "Guests"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/GuestDTO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/GuestDTO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/GuestDTO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Guests"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuestInsertDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuestInsertDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuestInsertDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/DealerCarDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DealerCarDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DealerCarDTO"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/WeatherForecast": {
       "get": {
         "tags": [
@@ -351,14 +651,125 @@
             "type": "integer",
             "format": "int32"
           },
-          "Stock": {
+          "BasePrice": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsultHistoryDTO": {
+        "type": "object",
+        "properties": {
+          "ConsultId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "SalesPersonId": {
             "type": "integer",
             "format": "int32",
             "nullable": true
           },
-          "BasePrice": {
-            "type": "number",
-            "format": "double",
+          "CarId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DealerCarId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ConsultDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "Notes": {
+            "type": "string",
+            "nullable": true
+          },
+          "GuestId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "GuestName": {
+            "type": "string",
+            "nullable": true
+          },
+          "CarModel": {
+            "type": "string",
+            "nullable": true
+          },
+          "SalesPersonName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DealerName": {
+            "type": "string",
+            "nullable": true
+          },
+          "SalesPerson": {
+            "$ref": "#/components/schemas/SalesPersonDTO"
+          },
+          "Car": {
+            "$ref": "#/components/schemas/CarDTO"
+          },
+          "Guest": {
+            "$ref": "#/components/schemas/GuestDTO"
+          },
+          "Dealer": {
+            "$ref": "#/components/schemas/DealerDTO"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsultHistoryInsertDTO": {
+        "type": "object",
+        "properties": {
+          "SalesPersonId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "CarId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DealerCarId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ConsultDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GuestId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsultHistoryUpdateStatusNotesDTO": {
+        "type": "object",
+        "properties": {
+          "Notes": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
             "nullable": true
           }
         },
@@ -385,6 +796,14 @@
           "Tax": {
             "type": "number",
             "format": "double",
+            "nullable": true
+          },
+          "Model": {
+            "type": "string",
+            "nullable": true
+          },
+          "Type": {
+            "type": "string",
             "nullable": true
           },
           "Car": {
@@ -414,6 +833,76 @@
           "PhoneNumber": {
             "type": "string",
             "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GuestDTO": {
+        "type": "object",
+        "properties": {
+          "GuestId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "FullName": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email": {
+            "type": "string",
+            "nullable": true
+          },
+          "Phone": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GuestInsertDTO": {
+        "type": "object",
+        "properties": {
+          "FullName": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email": {
+            "type": "string",
+            "nullable": true
+          },
+          "Phone": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalesPersonDTO": {
+        "type": "object",
+        "properties": {
+          "SalesPersonId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "DealerId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "FullName": {
+            "type": "string",
+            "nullable": true
+          },
+          "Email": {
+            "type": "string",
+            "nullable": true
+          },
+          "Phone": {
+            "type": "string",
+            "nullable": true
+          },
+          "Dealer": {
+            "$ref": "#/components/schemas/DealerDTO"
           }
         },
         "additionalProperties": false

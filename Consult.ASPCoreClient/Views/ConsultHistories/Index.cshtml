@@ -1,0 +1,57 @@
+﻿@model IEnumerable<Consult.ASPCoreClient.Models.ConsultHistory>
+
+@{
+    ViewData["Title"] = "Consult History List";
+}
+
+<h3>Consult History List</h3>
+<br/>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.First().ConsultId)</th>
+            <th>Guest Name</th>
+            <th>Dealer Name</th>
+            <th>Salesperson Name</th>
+            <th>Car Model</th>
+            <th>@Html.DisplayNameFor(model => model.First().ConsultDate)</th>
+            <th>Status</th> 
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ConsultId</td>
+                <td>@(item.GuestName ?? "N/A")</td>
+                <td>@(item.DealerName ?? "N/A")</td>
+                <td>@(item.SalesPersonName ?? "N/A")</td>
+                <td>@(item.CarModel ?? "N/A")</td>
+                <td>@item.ConsultDate?.ToString("yyyy-MM-dd HH:mm")</td>
+                <td>
+                        @switch (item.Status?.ToLower())
+                        {
+                            case "booked":
+                                <span class="badge bg-warning text-dark">Booked</span>;
+                                break;
+                            case "completed":
+                                <span class="badge bg-success">Completed</span>;
+                                break;
+                            case "cancelled":
+                                <span class="badge bg-danger">Cancelled</span>;
+                                break;
+                            default:
+                                <span class="badge bg-secondary">No Show</span>;
+                                break;
+                        }
+                 </td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.ConsultId" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.ConsultId" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

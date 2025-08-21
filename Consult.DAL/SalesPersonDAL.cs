@@ -43,4 +43,9 @@ public class SalesPersonDAL : ISalesPerson
     {
         throw new NotImplementedException();
     }
+
+    public SalesPerson GetByDealerId(int dealerId)
+    {
+        return _context.SalesPersons.FirstOrDefault(sp => sp.DealerId == dealerId);
+    }
 }

@@ -100,6 +100,7 @@ public partial class AutomotiveConsultContext : DbContext
             entity.Property(e => e.ConsultId).HasColumnName("ConsultID");
             entity.Property(e => e.CarId).HasColumnName("CarID");
             entity.Property(e => e.ConsultDate).HasColumnType("datetime");
+            entity.Property(e => e.DealerCarId).HasColumnName("DealerCarID");
             entity.Property(e => e.GuestId).HasColumnName("GuestID");
             entity.Property(e => e.Notes).HasMaxLength(500);
             entity.Property(e => e.SalesPersonId).HasColumnName("SalesPersonID");
@@ -111,6 +112,10 @@ public partial class AutomotiveConsultContext : DbContext
             entity.HasOne(d => d.Car).WithMany(p => p.ConsultHistories)
                 .HasForeignKey(d => d.CarId)
                 .HasConstraintName("FK__ConsultHi__CarID__45F365D3");
+
+            entity.HasOne(d => d.DealerCar).WithMany(p => p.ConsultHistories)
+                .HasForeignKey(d => d.DealerCarId)
+                .HasConstraintName("FK_ConsultHistory_DealerCar");
 
             entity.HasOne(d => d.Guest).WithMany(p => p.ConsultHistories)
                 .HasForeignKey(d => d.GuestId)

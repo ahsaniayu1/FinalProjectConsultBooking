@@ -1,5 +1,6 @@
 ﻿using Consult.BO.Models;
 using System;
+using Microsoft.EntityFrameworkCore;
 
 namespace Consult.DAL
 {
@@ -48,7 +49,14 @@ namespace Consult.DAL
 
         public IEnumerable<ConsultHistory> GetAll()
         {
-            return _context.ConsultHistories.ToList();
+            return _context.ConsultHistories
+                .Include(c => c.Car)
+                .Include(c => c.Guest)
+                .Include(c => c.SalesPerson)
+                    .ThenInclude(sp => sp.Dealer)
+                .Include(ch => ch.DealerCar)
+                    .ThenInclude(dc => dc.Dealer)
+                .ToList();
         }
 
         public IEnumerable<ConsultHistory> GetByConsultDate(DateTime consultDate)
@@ -62,13 +70,24 @@ namespace Consult.DAL
         public IEnumerable<ConsultHistory> GetByGuestId(int guestId)
         {
             return _context.ConsultHistories
+                .Include(c => c.Car)
+                .Include(c => c.Guest)
+                .Include(c => c.SalesPerson)
+                    .ThenInclude(sp => sp.Dealer)
+                .Include(ch => ch.DealerCar)
+                    .ThenInclude(dc => dc.Dealer)
                 .Where(c => c.GuestId == guestId)
                 .ToList();
         }
 
         public ConsultHistory GetById(int id)
         {
-            return _context.ConsultHistories.FirstOrDefault(c => c.ConsultId == id);
+            return _context.ConsultHistories
+                .Include(c => c.Car)
+                .Include(c => c.Guest)
+                .Include(c => c.SalesPerson)
+                    .ThenInclude(sp => sp.Dealer)
+                .FirstOrDefault(c => c.ConsultId == id);
         }
 
         public IEnumerable<ConsultHistory> GetBySalesPersonId(int salesPersonId)
@@ -106,6 +125,15 @@ namespace Consult.DAL
             {
                 throw new Exception("An error occurred while updating the ConsultHistory.", ex);
             }
+        }
+
+        public ConsultHistory GetByIdWithIncludes(int id)
+        {
+            return _context.ConsultHistories
+                .Include(c => c.Guest)
+                .Include(c => c.Car)
+                .Include(c => c.SalesPerson).ThenInclude(sp => sp.Dealer)
+                .FirstOrDefault(c => c.ConsultId == id);
         }
 
     }

@@ -6,8 +6,10 @@ public interface IConsultHistoryBL
 {
     IEnumerable<ConsultHistoryDTO> GetConsultHistories();
     ConsultHistoryDTO GetConsultHistoryById(int id);
+    IEnumerable<ConsultHistoryDTO> GetConsultHistoryByGuestId(int guestId);
     ConsultHistoryDTO AddConsultHistory(ConsultHistoryInsertDTO consultHistoryInsert);
-    ConsultHistoryDTO UpdateConsultHistory(ConsultHistoryDTO consultHistory);
+    //ConsultHistoryDTO UpdateConsultHistory(ConsultHistoryUpdateDTO consultHistoryUpdate);
+    ConsultHistoryDTO UpdateConsultHistory(int id, string notes, string status);
     void DeleteConsultHistory(int id);
 }
 

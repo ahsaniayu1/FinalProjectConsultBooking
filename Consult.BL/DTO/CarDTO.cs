@@ -12,7 +12,5 @@ public class CarDTO
 
     public string Color { get; set; }
     public int Year { get; set; }
-    public int? Stock { get; set; }
-
     public double? BasePrice { get; set; }
 }

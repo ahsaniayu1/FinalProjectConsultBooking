@@ -13,7 +13,11 @@ public class DealerCarDTO
 
     public decimal? Tax { get; set; }
 
-    public CarDTO Car { get; set; } = null!;
+    public string? Model { get; set; }
+    
+    public string Type { get; set; }
 
-    public DealerDTO Dealer { get; set; } = null!;
+    public CarDTO Car { get; set; }
+
+    public DealerDTO Dealer { get; set; }
 }

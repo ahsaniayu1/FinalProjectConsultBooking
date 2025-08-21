@@ -5,9 +5,16 @@ namespace Consult.BL.DTO
 {
     public class ConsultHistoryInsertDTO
     {
-        public int DealerId { get; set; }
-        public int CarId { get; set; }
-        public DateTime ConsultDate { get; set; }
+        public int? SalesPersonId { get; set; }
+
+        public int? CarId { get; set; }
+        public int? DealerCarId { get; set; }
+        public DateTime? ConsultDate { get; set; }
+        public int? GuestId { get; set; }
+
+        //public string Notes { get; set; }
+
+        //public string Status { get; set; } = "Booked";
     }
 
 }

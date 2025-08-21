@@ -34,5 +34,12 @@ namespace Consult.API.Controllers
             }
             return Ok(dealerCar);
         }
+
+        [HttpGet("dealer/{dealerId}")]
+        public IActionResult GetByDealerId(int dealerId)
+        {
+            var result = _dealerCarBL.GetDealerCarsByDealerId(dealerId);
+            return Ok(result);
+        }
     }
 }

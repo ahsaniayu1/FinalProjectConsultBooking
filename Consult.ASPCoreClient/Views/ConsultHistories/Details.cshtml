@@ -1,0 +1,41 @@
+﻿@model Consult.ASPCoreClient.Models.ConsultHistory
+
+@{
+    ViewData["Title"] = "Consultation Details";
+}
+
+<h3>Consultation Details</h3>
+
+<table class="table">
+    <tr>
+        <th>Date</th>
+        <td>@(Model.ConsultDate.HasValue ? Model.ConsultDate.Value.ToString("yyyy-MM-dd HH:mm") : "")</td>
+
+    </tr>
+    <tr>
+        <th>Status</th>
+        <td>@Model.Status</td>
+    </tr>
+    <tr>
+        <th>Notes</th>
+        <td>@Model.Notes</td>
+    </tr>
+    <tr>
+        <th>Guest</th>
+        <td>@Model.Guest?.FullName</td>
+    </tr>
+    <tr>
+        <th>Salesperson</th>
+        <td>@Model.SalesPerson?.FullName</td>
+    </tr>
+    <tr>
+        <th>Dealer</th>
+        <td>@Model.DealerCar?.Dealer?.DealerName</td>
+    </tr>
+    <tr>
+        <th>Car</th>
+        <td>@Model.DealerCar?.Car?.Year @Model.DealerCar?.Car?.Model</td>
+    </tr>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "API\\Consult.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebFormClient\\Consult.WebFormClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

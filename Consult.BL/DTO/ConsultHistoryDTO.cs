@@ -13,7 +13,7 @@ namespace Consult.BL.DTO
         public int? SalesPersonId { get; set; }
 
         public int? CarId { get; set; }
-
+        public int? DealerCarId { get; set; }
         public DateTime? ConsultDate { get; set; }
 
         public string Notes { get; set; }
@@ -21,8 +21,14 @@ namespace Consult.BL.DTO
         public int? GuestId { get; set; }
 
         public string Status { get; set; }
-        public SalesPersonDTO SalesPerson { get; set; } = null!;
-        public CarDTO Car { get; set; } = null!;
-        public GuestDTO Guest { get; set; } = null!;
+        public string GuestName { get; set; }
+        public string? CarModel { get; set; }
+        public string SalesPersonName { get; set; }
+        public string DealerName { get; set; }  
+
+        public SalesPersonDTO SalesPerson { get; set; }
+        public CarDTO Car { get; set; }
+        public GuestDTO Guest { get; set; }
+        public DealerDTO Dealer { get; set; }
     }
 }

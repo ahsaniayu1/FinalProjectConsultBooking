@@ -1,4 +1,6 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Linq;
 using AutoMapper;
 using Consult.BL.DTO;
 using Consult.DAL;
@@ -10,24 +12,64 @@ public class ConsultHistoryBL : IConsultHistoryBL
 {
     private readonly IMapper _mapper;
     private readonly IConsultHistory _consultHistoryDAL;
-    public ConsultHistoryBL(IMapper mapper, IConsultHistory consultHistoryDAL)
+    private readonly IDealerCar _dealerCarDAL;
+    private readonly ISalesPerson _salesPersonDAL;
+
+    public ConsultHistoryBL(
+        IMapper mapper,
+        IConsultHistory consultHistoryDAL,
+        IDealerCar dealerCarDAL,
+        ISalesPerson salesPersonDAL)
     {
-        _mapper = mapper;
+        _mapper = mapper ?? throw new ArgumentNullException(nameof(mapper));
         _consultHistoryDAL = consultHistoryDAL ?? throw new ArgumentNullException(nameof(consultHistoryDAL));
+        _dealerCarDAL = dealerCarDAL ?? throw new ArgumentNullException(nameof(dealerCarDAL));
+        _salesPersonDAL = salesPersonDAL ?? throw new ArgumentNullException(nameof(salesPersonDAL));
     }
 
     public ConsultHistoryDTO AddConsultHistory(ConsultHistoryInsertDTO consultHistoryInsertDto)
     {
         try
         {
+            // 1. Map DTO to entity
             var newConsultHistory = _mapper.Map<ConsultHistory>(consultHistoryInsertDto);
+
+            // 2. Set default fields
+            newConsultHistory.Status = "Booked";
+            newConsultHistory.Notes = null;
+
+            // 3. Set CarId and SalesPersonId from DealerCar
+            if (consultHistoryInsertDto.DealerCarId.HasValue)
+            {
+                var dealerCar = _dealerCarDAL.GetById(consultHistoryInsertDto.DealerCarId.Value);
+
+                if (dealerCar != null)
+                {
+                    newConsultHistory.CarId = dealerCar.CarId;
+
+                    if (dealerCar.DealerId.HasValue)
+                    {
+                        var salesPerson = _salesPersonDAL.GetByDealerId(dealerCar.DealerId.Value);
+                        if (salesPerson != null)
+                        {
+                            newConsultHistory.SalesPersonId = salesPerson.SalesPersonId;
+                        }
+                    }
+                }
+            }
+
+            // 4. Save to database
             _consultHistoryDAL.Create(newConsultHistory);
-            var result = _mapper.Map<ConsultHistoryDTO>(newConsultHistory);
+
+            // 5. Optionally fetch it with includes
+            var inserted = _consultHistoryDAL.GetByIdWithIncludes(newConsultHistory.ConsultId);
+
+            // 6. Map to DTO and return
+            var result = _mapper.Map<ConsultHistoryDTO>(inserted ?? newConsultHistory);
             return result;
         }
-        catch (System.Exception ex)
+        catch (Exception ex)
         {
-            // Log the exception (logging mechanism not shown here)
             throw new ArgumentException($"An error occurred while adding the consultation. {ex.Message}", ex);
         }
     }
@@ -35,10 +77,10 @@ public class ConsultHistoryBL : IConsultHistoryBL
     public void DeleteConsultHistory(int id)
     {
         try
-        { 
+        {
             _consultHistoryDAL.Delete(id);
         }
-        catch (System.Exception ex)
+        catch (Exception ex)
         {
             throw new ArgumentException($"An error occurred while deleting the consultation with ID {id}. {ex.Message}", ex);
         }
@@ -48,10 +90,12 @@ public class ConsultHistoryBL : IConsultHistoryBL
     {
         var consultHistories = _consultHistoryDAL.GetAll();
         var consultHistoryDtos = _mapper.Map<IEnumerable<ConsultHistoryDTO>>(consultHistories);
-        if (consultHistoryDtos == null)
+
+        if (consultHistoryDtos == null || !consultHistoryDtos.Any())
         {
             throw new Exception("No consult histories found.");
         }
+
         return consultHistoryDtos;
     }
 
@@ -62,23 +106,38 @@ public class ConsultHistoryBL : IConsultHistoryBL
         {
             throw new KeyNotFoundException($"Consult history with ID {id} not found.");
         }
-        var consultHistoryDto = _mapper.Map<ConsultHistoryDTO>(consultHistory);
-        return consultHistoryDto;
+
+        return _mapper.Map<ConsultHistoryDTO>(consultHistory);
     }
 
-    public ConsultHistoryDTO UpdateConsultHistory(ConsultHistoryDTO consultHistoryUpdateDto)
+    public IEnumerable<ConsultHistoryDTO> GetConsultHistoryByGuestId(int guestId)
+    {
+        var consultHistories = _consultHistoryDAL.GetAll()
+                                                  .Where(ch => ch.GuestId == guestId);
+        return _mapper.Map<IEnumerable<ConsultHistoryDTO>>(consultHistories);
+    }
+
+    public ConsultHistoryDTO UpdateConsultHistory(int id, string notes, string status)
     {
         try
         {
-            var editConsultHistory = _mapper.Map<ConsultHistory>(consultHistoryUpdateDto);
-            _consultHistoryDAL.Update(editConsultHistory);
-            var result = _mapper.Map<ConsultHistoryDTO>(editConsultHistory);
-            return result;
+            var existing = _consultHistoryDAL.GetById(id);
+
+            if (existing == null)
+            {
+                throw new ArgumentException($"Consultation with ID {id} not found.");
+            }
+
+            existing.Status = status;
+            existing.Notes = notes;
+
+            _consultHistoryDAL.Update(existing);
+
+            return _mapper.Map<ConsultHistoryDTO>(existing);
         }
-        catch (System.Exception ex)
+        catch (Exception ex)
         {
             throw new ArgumentException($"An error occurred while updating the consultation. {ex.Message}", ex);
         }
     }
-    // Implement methods for Consult History business logic here
 }

@@ -1,0 +1,57 @@
+﻿@model Consult.ASPCoreClient.Models.ConsultHistoryUpdate
+
+@{
+    ViewData["Title"] = "Update Consultation Status";
+}
+
+<h3>Update Consultation</h3>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="ConsultId" />
+
+    <div class="form-group">
+        <label>Guest Name</label>
+        <input class="form-control" name="GuestName" value="@Model.GuestName" readonly />
+        @* <input class="form-control" value="@Model.GuestName" type="hidden" /> *@
+    </div>
+
+    <div class="form-group">
+        <label>Dealer Name</label>
+        <input class="form-control" name="DealerName" value="@Model.DealerName" readonly />
+    </div>
+
+    <div class="form-group">
+        <label>Salesperson Name</label>
+        <input class="form-control" name="SalesPersonName" value="@Model.SalesPersonName" readonly />
+    </div>
+
+    <div class="form-group">
+        <label>Car Model</label>
+        <input class="form-control" name="CarModel" value="@Model.CarModel" readonly />
+    </div>
+
+    <div class="form-group">
+        <label>Consultation Date</label>
+        <input class="form-control" name="ConsultDate" value="@Model.ConsultDate?.ToString("yyyy-MM-dd HH:mm")" readonly />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Status" class="control-label">Status</label>
+        <select asp-for="Status" class="form-control">
+            <option value="Booked">Booked</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+            <option value="No Show">NoShow</option>
+        </select>
+        <span asp-validation-for="Status" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Notes" class="control-label">Notes</label>
+        <textarea asp-for="Notes" class="form-control"></textarea>
+        <span asp-validation-for="Notes" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

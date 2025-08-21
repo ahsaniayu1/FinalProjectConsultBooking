@@ -5,6 +5,6 @@ namespace Consult.DAL
 {
     public interface ISalesPerson : ICrud<SalesPerson>
     {
-
+        SalesPerson GetByDealerId(int dealerId);
     }
 }
