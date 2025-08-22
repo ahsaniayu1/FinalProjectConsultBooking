@@ -81,6 +81,35 @@ namespace Consult.ASPCoreClient.Services
             }
         }
 
+        public async Task<ConsultHistory> GetConsultHistoryByBookingCodeAsync(string bookingCode)
+        {
+            var response = await _httpClient.GetAsync($"api/ConsultHistories/Booking/{bookingCode}");
+            if (response.IsSuccessStatusCode)
+            {
+                var data = await response.Content.ReadAsStringAsync();
+                var consultHistory = JsonSerializer.Deserialize<ConsultHistory>(data, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                });
+
+                if (consultHistory == null)
+                {
+                    throw new ArgumentException($"Booking code: {bookingCode} not found");
+                }
+
+                return consultHistory;
+            }
+            else if (response.StatusCode == System.Net.HttpStatusCode.NotFound)
+            {
+                return null; // or throw if you prefer
+            }
+            else
+            {
+                throw new HttpRequestException($"Error fetching consult history by booking code: {response.ReasonPhrase}");
+            }
+        }
+
+
         public async Task<ConsultHistory> GetConsultHistoryByIdAsync(int id)
         {
             var response = await _httpClient.GetAsync($"api/ConsultHistories/{id}");

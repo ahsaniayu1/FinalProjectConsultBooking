@@ -11,11 +11,15 @@ namespace Consult.DAL
         {
             _context = context;
         }
+
         public ConsultHistory Create(ConsultHistory item)
         {
             try
             {
                 item.Status = "Booked";   // Default value for Status
+
+                // Generate unique BookingCode
+                item.BookingCode = GenerateUniqueBookingCode();
 
                 _context.ConsultHistories.Add(item);
                 _context.SaveChanges();
@@ -27,6 +31,32 @@ namespace Consult.DAL
             }
         }
 
+        private string GenerateBookingCode()
+        {
+            var random = new Random();
+            var digits = new char[8];
+
+            for (int i = 0; i < 8; i++)
+            {
+                digits[i] = (char)('0' + random.Next(0, 10));
+            }
+
+            return "BX" + new string(digits);
+        }
+
+        private string GenerateUniqueBookingCode()
+        {
+            string code;
+            bool exists;
+
+            do
+            {
+                code = GenerateBookingCode();
+                exists = _context.ConsultHistories.Any(ch => ch.BookingCode == code);
+            } while (exists);
+
+            return code;
+        }
         public void Delete(int id)
         {
             try
@@ -127,14 +157,34 @@ namespace Consult.DAL
             }
         }
 
-        public ConsultHistory GetByIdWithIncludes(int id)
+        public ConsultHistory GetByIdWithIncludes(int consultId)
         {
             return _context.ConsultHistories
-                .Include(c => c.Guest)
-                .Include(c => c.Car)
-                .Include(c => c.SalesPerson).ThenInclude(sp => sp.Dealer)
-                .FirstOrDefault(c => c.ConsultId == id);
+                .Include(ch => ch.SalesPerson)
+                    .ThenInclude(sp => sp.Dealer) // 👈 This is crucial
+                .Include(ch => ch.Guest)
+                .Include(ch => ch.Car)
+                .FirstOrDefault(ch => ch.ConsultId == consultId);
         }
 
+        public bool ExistsByBookingCode(string bookingCode)
+        {
+            return _context.ConsultHistories.Any(ch => ch.BookingCode == bookingCode);
+        }
+
+        public ConsultHistory GetByBookingCode(string bookingCode)
+        {
+            return _context.ConsultHistories
+                .Include(ch => ch.Guest)
+                .Include(ch => ch.Car)
+                .Include(ch => ch.SalesPerson)
+                    .ThenInclude(sp => sp.Dealer)
+                .FirstOrDefault(ch => ch.BookingCode == bookingCode);
+        }
+
+        object IConsultHistory.GetByBookingCode(string bookingCode)
+        {
+            return GetByBookingCode(bookingCode);
+        }
     }
 }

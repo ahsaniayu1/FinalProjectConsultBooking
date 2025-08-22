@@ -19,7 +19,7 @@ namespace WebFormClient.Models
         public DateTime? ConsultDate { get; set; }
 
         public string Notes { get; set; }
-
+        public string BookingCode { get; set; }
         public string Status { get; set; } = "Booked";
 
     }

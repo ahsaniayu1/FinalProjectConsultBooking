@@ -9,6 +9,10 @@
       {
         "Path": "WebFormClient\\Consult.WebFormClient.csproj",
         "Action": "Start"
+      },
+      {
+        "Path": "Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
+        "Action": "Start"
       }
     ]
   }

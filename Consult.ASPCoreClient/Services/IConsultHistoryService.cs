@@ -9,5 +9,7 @@ namespace Consult.ASPCoreClient.Services
         Task<ConsultHistory> GetConsultHistoryByIdAsync(int id);
         Task<ConsultHistory> UpdateConsultHistoryAsync(int id, string notes, string status);
         Task DeleteConsultHistoryAsync(int id);
+        Task<ConsultHistory> GetConsultHistoryByBookingCodeAsync(string bookingCode);
+
     }
 }

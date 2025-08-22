@@ -95,9 +95,16 @@ public partial class AutomotiveConsultContext : DbContext
 
             entity.ToTable("ConsultHistory");
 
+            entity.HasIndex(e => e.BookingCode, "IX_ConsultHistory_BookingCode")
+                .IsUnique()
+                .HasFilter("([BookingCode] IS NOT NULL)");
+
             entity.HasIndex(e => e.Status, "IX_ConsultHistory_Status");
 
             entity.Property(e => e.ConsultId).HasColumnName("ConsultID");
+            entity.Property(e => e.BookingCode)
+                .HasMaxLength(10)
+                .IsUnicode(false);
             entity.Property(e => e.CarId).HasColumnName("CarID");
             entity.Property(e => e.ConsultDate).HasColumnType("datetime");
             entity.Property(e => e.DealerCarId).HasColumnName("DealerCarID");

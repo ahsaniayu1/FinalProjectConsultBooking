@@ -24,11 +24,11 @@ namespace Consult.BL.DTO
         public string GuestName { get; set; }
         public string? CarModel { get; set; }
         public string SalesPersonName { get; set; }
-        public string DealerName { get; set; }  
+        public string? DealerName { get; set; }
+        public string BookingCode { get; set; }
 
         public SalesPersonDTO SalesPerson { get; set; }
         public CarDTO Car { get; set; }
         public GuestDTO Guest { get; set; }
-        public DealerDTO Dealer { get; set; }
     }
 }

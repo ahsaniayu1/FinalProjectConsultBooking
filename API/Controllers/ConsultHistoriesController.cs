@@ -23,10 +23,10 @@ namespace Consult.API.Controllers
             return Ok(consultHistories);
         }
 
-        [HttpGet("{id}")]
-        public ActionResult<ConsultHistoryDTO> GetConsultHistoryById(int id)
+        [HttpGet("{id:int}")]
+        public ActionResult<ConsultHistoryDTO> GetById(int id)
         {
-            var consultHistory = _consultHistoryBL.GetConsultHistoryById(id);
+            var consultHistory = _consultHistoryBL.GetById(id);
             if (consultHistory == null)
             {
                 return NotFound();
@@ -54,6 +54,7 @@ namespace Consult.API.Controllers
                 return Ok(new
                 {
                     message = "Consultation booked successfully.",
+                    bookingCode = result.BookingCode,  // return the generated booking code here
                     data = result
                 });
             }
@@ -119,6 +120,24 @@ namespace Consult.API.Controllers
                 return StatusCode(500, $"Internal server error: {ex.Message}");
             }
         }
+
+        [HttpGet("Booking/{code}")]
+        public IActionResult GetByBookingCode(string code)
+        {
+            try
+            {
+                var result = _consultHistoryBL.GetByBookingCode(code);
+                if (result == null)
+                    return NotFound("No consultation found with that booking code.");
+                
+                return Ok(result);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
+        }
+
 
     }
 }

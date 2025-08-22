@@ -21,7 +21,7 @@ public class MapperProfile : Profile
             .ForMember(dest => dest.GuestName, opt => opt.MapFrom(src => src.Guest.FullName))
             .ForMember(dest => dest.CarModel, opt => opt.MapFrom(src => src.Car.Model))
             .ForMember(dest => dest.SalesPersonName, opt => opt.MapFrom(src => src.SalesPerson.FullName))
-            .ForMember(dest => dest.DealerName, opt => opt .MapFrom(src => src.DealerCar.Dealer.DealerName));
+            .ForMember(dest => dest.DealerName, opt => opt .MapFrom(src => src.SalesPerson.Dealer.DealerName));
 
         CreateMap<ConsultHistoryInsertDTO, ConsultHistory>();
         CreateMap<ConsultHistoryUpdateDTO, ConsultHistory>();

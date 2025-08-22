@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Consult.ASPCoreClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+452187e6eac264327f5581fad6ba3121f3ce2337")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1828821a28573123cdf4c6c4fab285680353dbca")]
 [assembly: System.Reflection.AssemblyProductAttribute("Consult.ASPCoreClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Consult.ASPCoreClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -38,6 +38,8 @@ public class ConsultHistoryBL : IConsultHistoryBL
             newConsultHistory.Status = "Booked";
             newConsultHistory.Notes = null;
 
+            newConsultHistory.BookingCode = GenerateUniqueBookingCode();
+
             // 3. Set CarId and SalesPersonId from DealerCar
             if (consultHistoryInsertDto.DealerCarId.HasValue)
             {
@@ -74,6 +76,31 @@ public class ConsultHistoryBL : IConsultHistoryBL
         }
     }
 
+    private string GenerateUniqueBookingCode()
+    {
+        var random = new Random();
+        string bookingCode;
+
+        do
+        {
+            var digits = new char[8];
+            for (int i = 0; i < 8; i++)
+            {
+                digits[i] = (char)('0' + random.Next(10));
+            }
+
+            bookingCode = "BX" + new string(digits);
+
+            // Check if the generated code already exists in DB
+            bool exists = _consultHistoryDAL.ExistsByBookingCode(bookingCode);
+            if (!exists)
+                break;
+
+        } while (true);
+
+        return bookingCode;
+    }
+
     public void DeleteConsultHistory(int id)
     {
         try
@@ -99,7 +126,7 @@ public class ConsultHistoryBL : IConsultHistoryBL
         return consultHistoryDtos;
     }
 
-    public ConsultHistoryDTO GetConsultHistoryById(int id)
+    public ConsultHistoryDTO GetById(int id)
     {
         var consultHistory = _consultHistoryDAL.GetById(id);
         if (consultHistory == null)
@@ -139,5 +166,16 @@ public class ConsultHistoryBL : IConsultHistoryBL
         {
             throw new ArgumentException($"An error occurred while updating the consultation. {ex.Message}", ex);
         }
+    }
+
+    public ConsultHistoryDTO GetByBookingCode(string bookingCode)
+    {
+        var consult = _consultHistoryDAL.GetByBookingCode(bookingCode);
+        return _mapper.Map<ConsultHistoryDTO>(consult);
+    }
+
+    object IConsultHistoryBL.GetByBookingCode(string code)
+    {
+        return GetByBookingCode(code);
     }
 }

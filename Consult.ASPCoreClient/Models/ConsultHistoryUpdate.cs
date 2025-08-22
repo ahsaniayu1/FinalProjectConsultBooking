@@ -12,6 +12,7 @@
         public string SalesPersonName { get; set; }
         public string CarModel { get; set; }
         public DateTime? ConsultDate { get; set; }
+        public string BookingCode { get; set; }
     }
 
 

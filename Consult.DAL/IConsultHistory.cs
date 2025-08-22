@@ -5,6 +5,8 @@ namespace Consult.DAL;
 
 public interface IConsultHistory : ICrud<ConsultHistory>
 {
+    bool ExistsByBookingCode(string bookingCode);
+    object GetByBookingCode(string bookingCode);
     IEnumerable<ConsultHistory> GetByConsultDate(DateTime consultDate);
     IEnumerable<ConsultHistory> GetByGuestId(int guestId);
     ConsultHistory? GetByIdWithIncludes(int consultId);

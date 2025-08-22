@@ -109,7 +109,7 @@
   },
   {
     "ContainingType": "Consult.API.Controllers.ConsultHistoriesController",
-    "Method": "GetConsultHistoryById",
+    "Method": "GetById",
     "RelativePath": "api/ConsultHistories/{id}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -165,6 +165,22 @@
       {
         "Name": "consultHistoryUpdateDto",
         "Type": "Consult.BL.DTO.ConsultHistoryUpdateStatusNotesDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Consult.API.Controllers.ConsultHistoriesController",
+    "Method": "GetByBookingCode",
+    "RelativePath": "api/ConsultHistories/Booking/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
         "IsRequired": true
       }
     ],

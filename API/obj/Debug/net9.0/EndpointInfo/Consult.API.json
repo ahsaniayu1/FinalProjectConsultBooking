@@ -323,6 +323,28 @@
         }
       }
     },
+    "/api/ConsultHistories/Booking/{code}": {
+      "get": {
+        "tags": [
+          "ConsultHistories"
+        ],
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/DealerCars": {
       "get": {
         "tags": [
@@ -715,6 +737,10 @@
             "type": "string",
             "nullable": true
           },
+          "BookingCode": {
+            "type": "string",
+            "nullable": true
+          },
           "SalesPerson": {
             "$ref": "#/components/schemas/SalesPersonDTO"
           },
@@ -723,9 +749,6 @@
           },
           "Guest": {
             "$ref": "#/components/schemas/GuestDTO"
-          },
-          "Dealer": {
-            "$ref": "#/components/schemas/DealerDTO"
           }
         },
         "additionalProperties": false

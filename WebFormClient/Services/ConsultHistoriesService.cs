@@ -26,7 +26,7 @@ namespace WebFormClient.Services
             return JsonConvert.DeserializeObject<List<ConsultHistory>>(json);
         }
 
-        public async Task<ConsultHistory> AddConsultation(ConsultHistoryInsert consultHistoryInsert)
+        public async Task<ConsultHistory> AddConsultationAndGetBookingCode(ConsultHistoryInsert consultHistoryInsert)
         {
             try
             {
@@ -36,8 +36,13 @@ namespace WebFormClient.Services
 
                 if (response.IsSuccessStatusCode)
                 {
-                    var addedConsult = await response.Content.ReadAsStringAsync();
-                    return JsonConvert.DeserializeObject<ConsultHistory>(addedConsult);
+                    var responseContent = await response.Content.ReadAsStringAsync();
+
+                    dynamic parsed = JsonConvert.DeserializeObject<dynamic>(responseContent);
+                    var dataJson = JsonConvert.SerializeObject(parsed.data);
+
+                    // Deserialize into your model
+                    return JsonConvert.DeserializeObject<ConsultHistory>(dataJson);
                 }
                 else
                 {
@@ -50,6 +55,7 @@ namespace WebFormClient.Services
                 throw new Exception("An error occurred while calling the API: " + ex.Message, ex);
             }
         }
+
 
 
     }

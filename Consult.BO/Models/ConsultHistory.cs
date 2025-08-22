@@ -23,6 +23,8 @@ public partial class ConsultHistory
 
     public int? DealerCarId { get; set; }
 
+    public string BookingCode { get; set; }
+
     public virtual Car Car { get; set; }
 
     public virtual DealerCar DealerCar { get; set; }

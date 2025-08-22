@@ -8,10 +8,12 @@ namespace Consult.ASPCoreClient.Models
     public class ConsultHistory
     {
         public int ConsultId { get; set; }
+        public int SalesPersonId { get; set; }
         public int? GuestId { get; set; }
         public DateTime? ConsultDate { get; set; }
         public string Notes { get; set; }
         public string Status { get; set; } = "Booked";
+        public string BookingCode { get; set; }
 
         // Flat properties that API sends directly
         public string GuestName { get; set; }
@@ -23,6 +25,7 @@ namespace Consult.ASPCoreClient.Models
         public Guest Guest { get; set; }
         public SalesPerson SalesPerson { get; set; }
         public DealerCar DealerCar { get; set; }
+        public Car Car { get; set; }
     }
 
 

@@ -6,6 +6,8 @@ using System.Web.UI;
 using System.Web.UI.WebControls;
 using WebFormClient.Models;
 using WebFormClient.Services;
+using System.Web.UI.HtmlControls;
+
 
 namespace WebFormClient
 {
@@ -126,14 +128,32 @@ namespace WebFormClient
                     ConsultDate = DateTime.Parse(txtConsultDate.Text)
                 };
 
-                var consultResult = await _consultService.AddConsultation(consultation);
+                // Now returns ConsultHistory object
+                var consultResult = await _consultService.AddConsultationAndGetBookingCode(consultation);
 
-                ltMessage.Text = "<span class='alert alert-success'>Consultation booked successfully!</span>";
+                // Access BookingCode property
+                string bookingCode = consultResult?.BookingCode ?? "N/A";
+
+                // Show success message with booking code
+                toastMessage.Visible = true;
+                toastContent.InnerHtml = $"Consultation booked successfully!<br />Your booking code is: <strong>{bookingCode}</strong>";
+
+
+                // Optionally clear form
+                txtGuestName.Text = "";
+                txtEmail.Text = "";
+                txtPhone.Text = "";
+                txtConsultDate.Text = "";
+                ddlDealer.SelectedIndex = 0;
+                ddlCar.Items.Clear();
+                ddlCar.Items.Insert(0, new ListItem("Select Dealer First", ""));
+                ddlCar.Enabled = false;
             }
             catch (Exception ex)
             {
                 ltMessage.Text = $"<span class='alert alert-danger'>Error: {ex.Message}</span>";
             }
         }
+
     }
 }
