@@ -3,7 +3,23 @@
   "WorkspaceRootPath": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\webformclient\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\controllers\\consulthistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\consulthistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\webformclient\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|solutionrelative:webformclient\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
@@ -15,7 +31,7 @@
       "RelativeMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|solutionrelative:WebFormClient\\BookConsultation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\webformclient\\bookconsultation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\webformclient\\bookconsultation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{8CC8BA1A-F46E-44A5-8BB0-074CEBBF7DD4}|WebFormClient\\Consult.WebFormClient.csproj|solutionrelative:webformclient\\bookconsultation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
@@ -73,10 +89,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5B4B00EB-C867-49A7-B7E7-D76F1D019F58}|Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\consult.aspcoreclient\\models\\salesperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5B4B00EB-C867-49A7-B7E7-D76F1D019F58}|Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj|solutionrelative:consult.aspcoreclient\\models\\salesperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\controllers\\consulthistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\consulthistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B4B00EB-C867-49A7-B7E7-D76F1D019F58}|Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\consult.aspcoreclient\\models\\consulthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -194,20 +206,12 @@
       "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\icarbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\consult.dal\\iconsulthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|solutionrelative:consult.dal\\iconsulthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9CE60008-B1AC-4B68-8B51-54186553BCFC}|Consult.BO\\Consult.BO.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\consult.bo\\models\\automotiveconsultcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9CE60008-B1AC-4B68-8B51-54186553BCFC}|Consult.BO\\Consult.BO.csproj|solutionrelative:consult.bo\\models\\automotiveconsultcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C031723F-4957-47C7-9F33-4BDFF7271A83}|Consult.DAL\\Consult.DAL.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\consult.dal\\extensions\\dataaccesslayerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -342,10 +346,6 @@
       "RelativeMoniker": "D:0:0:{331A84D1-6AB7-4C0B-8CC7-ABF502900D25}|Consult.BL\\Consult.BL.csproj|solutionrelative:consult.bl\\salespersonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|d:\\users\\bsi80257\\source\\repos\\fix ril no fake\\solution_consultbooking\\api\\consult.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{275EF793-B0D8-4578-BB3B-8493BC7DB6C9}|API\\Consult.API.csproj|solutionrelative:api\\consult.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
@@ -389,628 +389,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BookConsultation.aspx.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\BookConsultation.aspx.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx.cs",
-              "RelativeToolTip": "WebFormClient\\BookConsultation.aspx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T15:18:21.565Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Default.aspx.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\Default.aspx.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx.cs",
-              "RelativeToolTip": "WebFormClient\\Default.aspx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T16:47:37.727Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Default.aspx",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx",
-              "RelativeDocumentMoniker": "WebFormClient\\Default.aspx",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx",
-              "RelativeToolTip": "WebFormClient\\Default.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-21T16:46:45.925Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BookConsultation.aspx",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx",
-              "RelativeDocumentMoniker": "WebFormClient\\BookConsultation.aspx",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx",
-              "RelativeToolTip": "WebFormClient\\BookConsultation.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-19T15:17:51.408Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ConsultHistoriesService.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\ConsultHistoriesService.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\Services\\ConsultHistoriesService.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\ConsultHistoriesService.cs",
-              "RelativeToolTip": "WebFormClient\\Services\\ConsultHistoriesService.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAuwDsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T06:17:14.847Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAuwF4AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T02:33:58.136Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAmwE8AAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T03:24:52.975Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T06:41:49.92Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ConsultHistoriesController.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
-              "ViewState": "AgIAAJEAAAAAAAAAAAAwwJ8AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T02:13:40.638Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T14:38:42.048Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Search.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T12:05:42.313Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T15:17:46.65Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Program.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Program.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Program.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T03:30:44.885Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T15:11:42.625Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Consult.ASPCoreClient.csproj",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-20T01:19:57.52Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IConsultHistoryService.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T01:22:07.153Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ConsultHistoryService.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
-              "ViewState": "AgIAAJoAAAAAAAAAAAAwwI8AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T01:20:34.041Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "SalesPerson.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\SalesPerson.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\SalesPerson.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\SalesPerson.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Models\\SalesPerson.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T06:32:25.316Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ConsultHistoriesController.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\ConsultHistoriesController.cs",
-              "RelativeDocumentMoniker": "API\\Controllers\\ConsultHistoriesController.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\ConsultHistoriesController.cs",
-              "RelativeToolTip": "API\\Controllers\\ConsultHistoriesController.cs",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAwwIMAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T06:25:27.229Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ConsultHistory.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA5wBsAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T01:15:13.392Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ConsultHistoryUpdate.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T01:16:56.701Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "DealerCarService.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\DealerCarService.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\DealerCarService.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\DealerCarService.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\DealerCarService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T06:19:35.955Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IDealerCarService.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T05:56:38.182Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
-              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
-              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T02:56:33.653Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Microsoft.Common.CurrentVersion.targets",
-              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ViewState": "AgIAANQTAAAAAAAAAAAnwOQTAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-08-21T09:47:24.909Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ConsultHistoryBL.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ConsultHistoryBL.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\ConsultHistoryBL.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ConsultHistoryBL.cs",
-              "RelativeToolTip": "Consult.BL\\ConsultHistoryBL.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAwCoAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T13:08:21.627Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "ConsultHistoryDAL.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\ConsultHistoryDAL.cs",
-              "RelativeDocumentMoniker": "Consult.DAL\\ConsultHistoryDAL.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\ConsultHistoryDAL.cs",
-              "RelativeToolTip": "Consult.DAL\\ConsultHistoryDAL.cs",
-              "ViewState": "AgIAAJUAAAAAAAAAAAAwwKcAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T10:06:41.758Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "MapperProfile.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Profiles\\MapperProfile.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\Profiles\\MapperProfile.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Profiles\\MapperProfile.cs",
-              "RelativeToolTip": "Consult.BL\\Profiles\\MapperProfile.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T03:37:39.701Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "ConsultHistoryInsertDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:12:54.337Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ConsultHistoryDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryDTO.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAA4wBwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:10:56.244Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "BusinessLayerServiceExtensions.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
-              "RelativeToolTip": "Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBAAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T13:57:29.533Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "CarDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\CarDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\CarDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\CarDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\CarDTO.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T10:54:59.636Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "ConsultHistoryInsert.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistoryInsert.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\Models\\ConsultHistoryInsert.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistoryInsert.cs",
-              "RelativeToolTip": "WebFormClient\\Models\\ConsultHistoryInsert.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T04:07:47.247Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "ConsultHistory.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistory.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\Models\\ConsultHistory.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistory.cs",
-              "RelativeToolTip": "WebFormClient\\Models\\ConsultHistory.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T04:01:59.759Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "DealerDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\DealerDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\DealerDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T10:55:50.616Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "SalesPersonDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\SalesPersonDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\SalesPersonDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\SalesPersonDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\SalesPersonDTO.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:08:51.181Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "GuestInsertDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestInsertDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\GuestInsertDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestInsertDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\GuestInsertDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:56:59.05Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "GuestDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\GuestDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\GuestDTO.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:06:34.558Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "DealerCarDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerCarDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\DealerCarDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerCarDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\DealerCarDTO.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T10:59:04.975Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "ConsultHistoryUpdateDTO.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
-              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBMAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:32:04.372Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "DealerBL.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DealerBL.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\DealerBL.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DealerBL.cs",
-              "RelativeToolTip": "Consult.BL\\DealerBL.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAcwB0AAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:12:48.22Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "DealerCarsController.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealerCarsController.cs",
-              "RelativeDocumentMoniker": "API\\Controllers\\DealerCarsController.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealerCarsController.cs",
-              "RelativeToolTip": "API\\Controllers\\DealerCarsController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwC0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T14:47:20.048Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "CarsController.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\CarsController.cs",
-              "RelativeDocumentMoniker": "API\\Controllers\\CarsController.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\CarsController.cs",
-              "RelativeToolTip": "API\\Controllers\\CarsController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T14:10:42.201Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "DealersService.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\DealersService.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\Services\\DealersService.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\DealersService.cs",
-              "RelativeToolTip": "WebFormClient\\Services\\DealersService.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T04:34:42.654Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Dealer.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\Dealer.cs",
-              "RelativeDocumentMoniker": "WebFormClient\\Models\\Dealer.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\Dealer.cs",
-              "RelativeToolTip": "WebFormClient\\Models\\Dealer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T03:55:07.701Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "DealersController.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealersController.cs",
-              "RelativeDocumentMoniker": "API\\Controllers\\DealersController.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealersController.cs",
-              "RelativeToolTip": "API\\Controllers\\DealersController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAswBoAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T14:44:03.42Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "IConsultHistoryBL.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IConsultHistoryBL.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\IConsultHistoryBL.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IConsultHistoryBL.cs",
-              "RelativeToolTip": "Consult.BL\\IConsultHistoryBL.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T13:06:39.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "ICarBL.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ICarBL.cs",
-              "RelativeDocumentMoniker": "Consult.BL\\ICarBL.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ICarBL.cs",
-              "RelativeToolTip": "Consult.BL\\ICarBL.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:03:29.361Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Program.cs",
               "RelativeDocumentMoniker": "API\\Program.cs",
@@ -1023,33 +402,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "IConsultHistory.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\IConsultHistory.cs",
-              "RelativeDocumentMoniker": "Consult.DAL\\IConsultHistory.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\IConsultHistory.cs",
-              "RelativeToolTip": "Consult.DAL\\IConsultHistory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:59:49.231Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "AutomotiveConsultContext.cs",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BO\\Models\\AutomotiveConsultContext.cs",
-              "RelativeDocumentMoniker": "Consult.BO\\Models\\AutomotiveConsultContext.cs",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BO\\Models\\AutomotiveConsultContext.cs",
-              "RelativeToolTip": "Consult.BO\\Models\\AutomotiveConsultContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T04:20:34.381Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 2,
               "Title": "GuestsController.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\GuestsController.cs",
               "RelativeDocumentMoniker": "API\\Controllers\\GuestsController.cs",
@@ -1062,7 +415,620 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T14:53:13.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsultHistoriesController.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\ConsultHistoriesController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ConsultHistoriesController.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\ConsultHistoriesController.cs",
+              "RelativeToolTip": "API\\Controllers\\ConsultHistoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:25:27.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx",
+              "RelativeDocumentMoniker": "WebFormClient\\Default.aspx",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx",
+              "RelativeToolTip": "WebFormClient\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-21T16:46:45.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\Default.aspx.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Default.aspx.cs",
+              "RelativeToolTip": "WebFormClient\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:47:37.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookConsultation.aspx.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\BookConsultation.aspx.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx.cs",
+              "RelativeToolTip": "WebFormClient\\BookConsultation.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:18:21.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookConsultation.aspx",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx",
+              "RelativeDocumentMoniker": "WebFormClient\\BookConsultation.aspx",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\BookConsultation.aspx",
+              "RelativeToolTip": "WebFormClient\\BookConsultation.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-19T15:17:51.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConsultHistoriesService.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\ConsultHistoriesService.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\Services\\ConsultHistoriesService.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\ConsultHistoriesService.cs",
+              "RelativeToolTip": "WebFormClient\\Services\\ConsultHistoriesService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:17:14.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Index.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAuwF4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T02:33:58.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Edit.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwE8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T03:24:52.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T06:41:49.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConsultHistoriesController.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Controllers\\ConsultHistoriesController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAwwJ8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T02:13:40.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Delete.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:38:42.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:05:42.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T15:17:46.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Program.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Program.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Program.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T03:30:44.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T15:11:42.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Consult.ASPCoreClient.csproj",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Consult.ASPCoreClient.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T01:19:57.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IConsultHistoryService.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\IConsultHistoryService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:22:07.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConsultHistoryService.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\ConsultHistoryService.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAwwI8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:20:34.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SalesPerson.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\SalesPerson.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\SalesPerson.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\SalesPerson.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Models\\SalesPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T06:32:25.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConsultHistory.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Models\\ConsultHistory.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA5wBsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:15:13.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConsultHistoryUpdate.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Models\\ConsultHistoryUpdate.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:16:56.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DealerCarService.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\DealerCarService.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\DealerCarService.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\DealerCarService.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\DealerCarService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T06:19:35.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IDealerCarService.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Services\\IDealerCarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T05:56:38.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
+              "RelativeToolTip": "Consult.ASPCoreClient\\Views\\ConsultHistories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T02:56:33.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAANQTAAAAAAAAAAAnwOQTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-21T09:47:24.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ConsultHistoryBL.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ConsultHistoryBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\ConsultHistoryBL.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ConsultHistoryBL.cs",
+              "RelativeToolTip": "Consult.BL\\ConsultHistoryBL.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:08:21.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConsultHistoryDAL.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\ConsultHistoryDAL.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\ConsultHistoryDAL.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\ConsultHistoryDAL.cs",
+              "RelativeToolTip": "Consult.DAL\\ConsultHistoryDAL.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAwwKcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:06:41.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MapperProfile.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Profiles\\MapperProfile.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\Profiles\\MapperProfile.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Profiles\\MapperProfile.cs",
+              "RelativeToolTip": "Consult.BL\\Profiles\\MapperProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T03:37:39.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConsultHistoryInsertDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryInsertDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:12:54.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ConsultHistoryDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryDTO.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA4wBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:10:56.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BusinessLayerServiceExtensions.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "RelativeToolTip": "Consult.BL\\Extensions\\BusinessLayerServiceExtensions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:57:29.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CarDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\CarDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\CarDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\CarDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\CarDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:54:59.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ConsultHistoryInsert.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistoryInsert.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\Models\\ConsultHistoryInsert.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistoryInsert.cs",
+              "RelativeToolTip": "WebFormClient\\Models\\ConsultHistoryInsert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T04:07:47.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ConsultHistory.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistory.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\Models\\ConsultHistory.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\ConsultHistory.cs",
+              "RelativeToolTip": "WebFormClient\\Models\\ConsultHistory.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T04:01:59.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DealerDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\DealerDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\DealerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:55:50.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SalesPersonDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\SalesPersonDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:08:51.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GuestInsertDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\GuestInsertDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:56:59.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "GuestDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\GuestDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\GuestDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\GuestDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:06:34.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DealerCarDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerCarDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\DealerCarDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\DealerCarDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\DealerCarDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:59:04.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ConsultHistoryUpdateDTO.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "RelativeToolTip": "Consult.BL\\DTO\\ConsultHistoryUpdateDTO.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:32:04.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DealerBL.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DealerBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\DealerBL.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DealerBL.cs",
+              "RelativeToolTip": "Consult.BL\\DealerBL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:12:48.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DealerCarsController.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealerCarsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\DealerCarsController.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealerCarsController.cs",
+              "RelativeToolTip": "API\\Controllers\\DealerCarsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:47:20.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\CarsController.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:10:42.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DealersService.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\DealersService.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\Services\\DealersService.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\DealersService.cs",
+              "RelativeToolTip": "WebFormClient\\Services\\DealersService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T04:34:42.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Dealer.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\Dealer.cs",
+              "RelativeDocumentMoniker": "WebFormClient\\Models\\Dealer.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\Dealer.cs",
+              "RelativeToolTip": "WebFormClient\\Models\\Dealer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T03:55:07.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DealersController.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealersController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\DealersController.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Controllers\\DealersController.cs",
+              "RelativeToolTip": "API\\Controllers\\DealersController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:44:03.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IConsultHistoryBL.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IConsultHistoryBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\IConsultHistoryBL.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IConsultHistoryBL.cs",
+              "RelativeToolTip": "Consult.BL\\IConsultHistoryBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:06:39.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ICarBL.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ICarBL.cs",
+              "RelativeDocumentMoniker": "Consult.BL\\ICarBL.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ICarBL.cs",
+              "RelativeToolTip": "Consult.BL\\ICarBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:03:29.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IConsultHistory.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\IConsultHistory.cs",
+              "RelativeDocumentMoniker": "Consult.DAL\\IConsultHistory.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\IConsultHistory.cs",
+              "RelativeToolTip": "Consult.DAL\\IConsultHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:59:49.231Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 52,
+              "Title": "AutomotiveConsultContext.cs",
+              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "RelativeDocumentMoniker": "Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "RelativeToolTip": "Consult.BO\\Models\\AutomotiveConsultContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T04:20:34.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
               "Title": "DataAccessLayerExtensions.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
@@ -1070,12 +1036,11 @@
               "RelativeToolTip": "Consult.DAL\\Extensions\\DataAccessLayerExtensions.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAwwBQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:24:56.234Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:24:56.234Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 54,
               "Title": "ISalesPerson.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\ISalesPerson.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\ISalesPerson.cs",
@@ -1083,12 +1048,11 @@
               "RelativeToolTip": "Consult.DAL\\ISalesPerson.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T10:40:52.753Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T10:40:52.753Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 55,
               "Title": "SalesPersonDAL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\SalesPersonDAL.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\SalesPersonDAL.cs",
@@ -1096,12 +1060,11 @@
               "RelativeToolTip": "Consult.DAL\\SalesPersonDAL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T10:42:18.764Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T10:42:18.764Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 56,
               "Title": "DealerCar.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\DealerCar.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Models\\DealerCar.cs",
@@ -1109,12 +1072,11 @@
               "RelativeToolTip": "WebFormClient\\Models\\DealerCar.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T03:55:37.478Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T03:55:37.478Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 57,
               "Title": "DealerDAL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\DealerDAL.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\DealerDAL.cs",
@@ -1122,12 +1084,11 @@
               "RelativeToolTip": "Consult.DAL\\DealerDAL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:28:50.771Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:28:50.771Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 58,
               "Title": "GuestService.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\GuestService.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Services\\GuestService.cs",
@@ -1135,12 +1096,11 @@
               "RelativeToolTip": "WebFormClient\\Services\\GuestService.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAYwCgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T14:39:41.508Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T14:39:41.508Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 59,
               "Title": "DealerCarsService.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\DealerCarsService.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Services\\DealerCarsService.cs",
@@ -1148,12 +1108,11 @@
               "RelativeToolTip": "WebFormClient\\Services\\DealerCarsService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T05:39:49.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T05:39:49.795Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 60,
               "Title": "DealerCarDAL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\DealerCarDAL.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\DealerCarDAL.cs",
@@ -1161,12 +1120,11 @@
               "RelativeToolTip": "Consult.DAL\\DealerCarDAL.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAYwCcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:32:12.687Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:32:12.687Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 61,
               "Title": "CarDAL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\CarDAL.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\CarDAL.cs",
@@ -1174,12 +1132,11 @@
               "RelativeToolTip": "Consult.DAL\\CarDAL.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAgwCQAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:11:14.074Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:11:14.074Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 62,
               "Title": "DealerCarBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\DealerCarBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\DealerCarBL.cs",
@@ -1187,12 +1144,11 @@
               "RelativeToolTip": "Consult.BL\\DealerCarBL.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAIwCUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:25:29.934Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:25:29.934Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 63,
               "Title": "IDealerCar.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\IDealerCar.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\IDealerCar.cs",
@@ -1200,12 +1156,11 @@
               "RelativeToolTip": "Consult.DAL\\IDealerCar.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:31:24.346Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:31:24.346Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 64,
               "Title": "ICrud.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\ICrud.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\ICrud.cs",
@@ -1213,12 +1168,11 @@
               "RelativeToolTip": "Consult.DAL\\ICrud.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T08:44:49.727Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T08:44:49.727Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 65,
               "Title": "IDealerCarBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IDealerCarBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\IDealerCarBL.cs",
@@ -1226,12 +1180,11 @@
               "RelativeToolTip": "Consult.BL\\IDealerCarBL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:24:35.559Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:24:35.559Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 66,
               "Title": "IDealerBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IDealerBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\IDealerBL.cs",
@@ -1239,12 +1192,11 @@
               "RelativeToolTip": "Consult.BL\\IDealerBL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:11:14.742Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:11:14.742Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 67,
               "Title": "GuestInsert.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\GuestInsert.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Models\\GuestInsert.cs",
@@ -1252,12 +1204,11 @@
               "RelativeToolTip": "WebFormClient\\Models\\GuestInsert.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T03:59:55.391Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T03:59:55.391Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 68,
               "Title": "Guest.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\Guest.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Models\\Guest.cs",
@@ -1265,12 +1216,11 @@
               "RelativeToolTip": "WebFormClient\\Models\\Guest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T03:57:33.75Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T03:57:33.75Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 69,
               "Title": "Dealer.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\Dealer.cs",
               "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\Dealer.cs",
@@ -1278,12 +1228,11 @@
               "RelativeToolTip": "Consult.ASPCoreClient\\Models\\Dealer.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T06:04:22.772Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T06:04:22.772Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 70,
               "Title": "ConsultHistoryInsert.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\ConsultHistoryInsert.cs",
               "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\ConsultHistoryInsert.cs",
@@ -1291,12 +1240,11 @@
               "RelativeToolTip": "Consult.ASPCoreClient\\Models\\ConsultHistoryInsert.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAQwA0AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T02:22:06.475Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T02:22:06.475Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 71,
               "Title": "Car.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\Car.cs",
               "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\Car.cs",
@@ -1304,12 +1252,11 @@
               "RelativeToolTip": "Consult.ASPCoreClient\\Models\\Car.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T05:47:49.299Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T05:47:49.299Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 72,
               "Title": "DealerCar.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\DealerCar.cs",
               "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\DealerCar.cs",
@@ -1317,12 +1264,11 @@
               "RelativeToolTip": "Consult.ASPCoreClient\\Models\\DealerCar.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T06:04:28.57Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T06:04:28.57Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 73,
               "Title": "Guest.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\Guest.cs",
               "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\Guest.cs",
@@ -1330,12 +1276,11 @@
               "RelativeToolTip": "Consult.ASPCoreClient\\Models\\Guest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T06:04:37.725Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T06:04:37.725Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 74,
               "Title": "GuestInsert.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.ASPCoreClient\\Models\\GuestInsert.cs",
               "RelativeDocumentMoniker": "Consult.ASPCoreClient\\Models\\GuestInsert.cs",
@@ -1343,12 +1288,11 @@
               "RelativeToolTip": "Consult.ASPCoreClient\\Models\\GuestInsert.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T06:04:43.826Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T06:04:43.826Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 75,
               "Title": "CarsService.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Services\\CarsService.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Services\\CarsService.cs",
@@ -1356,12 +1300,11 @@
               "RelativeToolTip": "WebFormClient\\Services\\CarsService.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAQwBwAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T04:22:10.6Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T04:22:10.6Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 76,
               "Title": "Car.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\WebFormClient\\Models\\Car.cs",
               "RelativeDocumentMoniker": "WebFormClient\\Models\\Car.cs",
@@ -1369,12 +1312,11 @@
               "RelativeToolTip": "WebFormClient\\Models\\Car.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T03:53:39.094Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T03:53:39.094Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 77,
               "Title": "Consult.API.csproj",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\Consult.API.csproj",
               "RelativeDocumentMoniker": "API\\Consult.API.csproj",
@@ -1386,7 +1328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 78,
               "Title": "GuestBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\GuestBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\GuestBL.cs",
@@ -1394,12 +1336,11 @@
               "RelativeToolTip": "Consult.BL\\GuestBL.cs",
               "ViewState": "AgIAACgAAAAAAAAAAAAkwBIAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:34:53.753Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:34:53.753Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 79,
               "Title": "IGuestBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\IGuestBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\IGuestBL.cs",
@@ -1407,12 +1348,11 @@
               "RelativeToolTip": "Consult.BL\\IGuestBL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:29:17.457Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:29:17.457Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 80,
               "Title": "GuestDAL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\GuestDAL.cs",
               "RelativeDocumentMoniker": "Consult.DAL\\GuestDAL.cs",
@@ -1420,12 +1360,11 @@
               "RelativeToolTip": "Consult.DAL\\GuestDAL.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAxwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:37:55.727Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:37:55.727Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 81,
               "Title": "CarBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\CarBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\CarBL.cs",
@@ -1433,12 +1372,11 @@
               "RelativeToolTip": "Consult.BL\\CarBL.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAYwCYAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T08:45:20.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T08:45:20.345Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 82,
               "Title": "Consult.DAL.csproj",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.DAL\\Consult.DAL.csproj",
               "RelativeDocumentMoniker": "Consult.DAL\\Consult.DAL.csproj",
@@ -1450,7 +1388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 83,
               "Title": "Consult.BL.csproj",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\Consult.BL.csproj",
               "RelativeDocumentMoniker": "Consult.BL\\Consult.BL.csproj",
@@ -1462,7 +1400,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 84,
               "Title": "ISalesPersonBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\ISalesPersonBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\ISalesPersonBL.cs",
@@ -1470,12 +1408,11 @@
               "RelativeToolTip": "Consult.BL\\ISalesPersonBL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:56:34.617Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:56:34.617Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 85,
               "Title": "SalesPersonBL.cs",
               "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\Consult.BL\\SalesPersonBL.cs",
               "RelativeDocumentMoniker": "Consult.BL\\SalesPersonBL.cs",
@@ -1483,21 +1420,7 @@
               "RelativeToolTip": "Consult.BL\\SalesPersonBL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T12:59:32.161Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 85,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\appsettings.json",
-              "RelativeDocumentMoniker": "API\\appsettings.json",
-              "ToolTip": "D:\\Users\\bsi80257\\source\\repos\\Fix ril no fake\\Solution_ConsultBooking\\API\\appsettings.json",
-              "RelativeToolTip": "API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-16T14:53:13.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T12:59:32.161Z"
             },
             {
               "$type": "Document",
@@ -1520,8 +1443,7 @@
               "RelativeToolTip": "Consult.DAL\\ICar.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:09:12.681Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:09:12.681Z"
             },
             {
               "$type": "Document",
@@ -1533,8 +1455,7 @@
               "RelativeToolTip": "Consult.DAL\\IGuest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:36:46.961Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:36:46.961Z"
             },
             {
               "$type": "Document",
@@ -1546,8 +1467,7 @@
               "RelativeToolTip": "Consult.DAL\\IDealer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T09:27:20.193Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T09:27:20.193Z"
             },
             {
               "$type": "Document",
@@ -1559,8 +1479,7 @@
               "RelativeToolTip": "Consult.BO\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T08:44:18.594Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-16T08:44:18.594Z"
             }
           ]
         }
